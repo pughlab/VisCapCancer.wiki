@@ -13,3 +13,5 @@ You need to modify your configuaration file VisCapCancer.cfg with the help of th
 > cov_file_pattern # the extension in depth of coverage files that are used.
 
 > cov_field  # The column that is read from the coverage files. Do not change if using gatk depth of coverage 
+
+Generally you do not need to change the rest of the config file unless under specific conditions. 
