@@ -1,1 +1,2 @@
-> panel.of.normals <- "PanelOfNormals" #Set to FALSE if no normals are to be used
+> panel.of.normals <- "PanelOfNormals" # This is the directory where all the normal depth of coverage files are
+> custom_gridlines_file <- "ucsc.cytoBandIdeo.centromeres.txt" # The path for the cytoband file. Can be downloaded from ucsc 
